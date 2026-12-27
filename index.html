@@ -6,35 +6,41 @@
 <title>Market241 - Le marché du Gabon, dans ta poche</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#f4f6f4;color:#1a2b1a}
-header{background:#0a7a3d;color:#fff;padding:28px 18px;text-align:center}
-header h1{font-size:42px}header p{margin-top:6px;font-size:17px}
-.boutons{margin-top:20px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.boutons a{background:#fff;color:#0a7a3d;padding:14px 20px;border-radius:30px;text-decoration:none;font-weight:bold}
-.boutons a.c{background:#f7c948;color:#1a2b1a}
+body{background:#f4f6f4;color:#14213d}
+header{background:linear-gradient(rgba(0,90,50,.82),rgba(20,60,140,.82)),url('https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=1000') center/cover;color:#fff;padding:36px 18px;text-align:center}
+header h1{font-size:48px;color:#fcd116;text-shadow:2px 2px 0 rgba(0,0,0,.3)}
+header p{margin-top:6px;font-size:17px;font-weight:bold}
+.drapeau{height:8px;background:linear-gradient(to right,#009e60 33%,#fcd116 33%,#fcd116 66%,#3a75c4 66%)}
+.boutons{margin-top:22px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.boutons a{background:#3a75c4;color:#fff;padding:15px 22px;border-radius:30px;text-decoration:none;font-weight:bold;font-size:17px}
+.boutons a.c{background:#fcd116;color:#14213d}
 .pub{max-width:900px;margin:16px auto 0;padding:0 16px}
-.pub div{background:linear-gradient(135deg,#f7c948,#f39c12);border-radius:16px;padding:24px 18px;text-align:center}
-.pub h2{font-size:24px;margin:8px 0}.pub p{margin-bottom:16px}
-.pub a{background:#0a7a3d;color:#fff;padding:13px 22px;border-radius:30px;text-decoration:none;font-weight:bold;display:inline-block}
+.pub div{background:linear-gradient(135deg,#fcd116,#ffb703);border:3px solid #3a75c4;border-radius:16px;padding:24px 18px;text-align:center}
+.pub h2{font-size:26px;margin:8px 0;color:#14213d}.pub p{margin-bottom:16px}
+.pub a{background:#009e60;color:#fff;padding:13px 22px;border-radius:30px;text-decoration:none;font-weight:bold;display:inline-block}
 section{padding:26px 16px;max-width:900px;margin:auto}
 h2{font-size:26px;margin-bottom:6px}.sous{color:#555;margin-bottom:18px}
 .grille{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.carte,.vedette{background:#fff;border-radius:16px;padding:20px 14px;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.08)}
-.vedette{border:2px dashed #f39c12;box-shadow:none}
-.icone{font-size:38px}.carte h3,.vedette h3{margin-top:8px;font-size:17px}
-.carte p,.vedette p{color:#666;font-size:13px;margin-top:4px}
-.vedette a{color:#0a7a3d;font-weight:bold;text-decoration:none;display:inline-block;margin-top:10px}
+.carte{background:#fff;border-radius:16px;overflow:hidden;text-align:center;box-shadow:0 3px 10px rgba(0,0,0,.12)}
+.carte img{width:100%;height:110px;object-fit:cover;display:block;background:#3a75c4}
+.carte h3{margin-top:10px;font-size:17px}
+.carte p{color:#666;font-size:13px;margin:4px 6px 14px}
+.vedette{background:#fff;border:3px dashed #ffb703;border-radius:16px;padding:20px 14px;text-align:center}
+.vedette .icone{font-size:38px}.vedette h3{margin-top:8px;font-size:17px}
+.vedette p{color:#666;font-size:13px;margin-top:4px}
+.vedette a{color:#009e60;font-weight:bold;text-decoration:none;display:inline-block;margin-top:10px}
 .bloc{background:#fff;border-radius:16px;padding:22px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
 .bloc p{line-height:1.6;margin-bottom:12px}
-.conseiller{background:#0a7a3d;border-radius:16px;padding:22px;color:#fff}
+.conseiller{background:linear-gradient(135deg,#009e60,#3a75c4);border-radius:16px;padding:22px;color:#fff}
 .conseiller p{line-height:1.6;margin-bottom:12px}
 input,select,textarea{width:100%;padding:13px;margin:7px 0;border:1px solid #ccc;border-radius:10px;font-size:16px}
-button{width:100%;background:#0a7a3d;color:#fff;border:none;padding:15px;border-radius:30px;font-size:17px;font-weight:bold;margin-top:10px}
-.conseiller button{background:#f7c948;color:#1a2b1a}
+button{width:100%;background:#009e60;color:#fff;border:none;padding:15px;border-radius:30px;font-size:17px;font-weight:bold;margin-top:10px}
+.conseiller button{background:#fcd116;color:#14213d}
 .contacts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
-.contacts a{text-align:center;background:#e8f5ec;color:#0a7a3d;padding:13px;border-radius:12px;text-decoration:none;font-weight:bold}
-.flottant{position:fixed;right:16px;bottom:16px;background:#0a7a3d;color:#fff;padding:14px 18px;border-radius:30px;text-decoration:none;font-weight:bold;box-shadow:0 4px 12px rgba(0,0,0,.3);z-index:10}
-footer{background:#0a7a3d;color:#fff;text-align:center;padding:22px 14px}
+.contacts a{text-align:center;background:#e8f0fe;color:#1450a0;padding:13px;border-radius:12px;text-decoration:none;font-weight:bold}
+.flottant{position:fixed;right:16px;bottom:16px;background:#009e60;color:#fff;padding:14px 18px;border-radius:30px;text-decoration:none;font-weight:bold;box-shadow:0 4px 12px rgba(0,0,0,.3);z-index:10;border:2px solid #fcd116}
+footer{background:#14213d;color:#fff;text-align:center;padding:22px 14px}
+footer b{color:#fcd116;font-size:20px}
 </style>
 </head>
 <body>
@@ -44,6 +50,7 @@ footer{background:#0a7a3d;color:#fff;text-align:center;padding:22px 14px}
 <p>Toutes les boutiques de Libreville, au même endroit.</p>
 <div class="boutons"><a href="#client">Je suis client</a><a class="c" href="#commercant">Je suis commerçant</a></div>
 </header>
+<div class="drapeau"></div>
 <div class="pub"><div>
 <b>📢 ESPACE PUBLICITAIRE</b>
 <h2>Votre boutique ici</h2>
@@ -111,12 +118,29 @@ footer{background:#0a7a3d;color:#fff;text-align:center;padding:22px 14px}
 </div>
 </div>
 </section>
+<div class="drapeau"></div>
 <footer><p><b>Market241</b></p><p>Le regroupement des commerçants du Gabon.</p><p>074 60 50 76 / 065 60 50 76</p></footer>
 <a class="flottant" href="#conseiller">💬 Conseiller</a>
 <script>
-var cats=[["👕","Vêtements","Mode homme, femme, enfant"],["👟","Chaussures","Toutes les pointures"],["🛒","Supermarché","Alimentation et courses"],["🚗","Automobile","Véhicules, pièces, garages"],["📱","Téléphones","Smartphones et accessoires"],["💄","Beauté","Cosmétiques et soins"],["🍽️","Restauration","Restaurants et plats"],["🏠","Maison","Meubles et équipement"],["🏗️","Construction","Matériaux et BTP"],["🏡","Immobilier","Location et vente"],["💊","Santé","Pharmacies et soins"],["🌾","Agriculture","Produits du terroir"],["🔧","Services","Réparations et artisans"],["🏪","Petites structures","Commerces de quartier"]];
+var cats=[
+["Vêtements","Mode homme, femme, enfant","photo-1441986300917-64674bd600d8"],
+["Chaussures","Toutes les pointures","photo-1542291026-7eec264c27ff"],
+["Supermarché","Alimentation et courses","photo-1542838132-92c53300491e"],
+["Automobile","Véhicules, pièces, garages","photo-1494976388531-d1058494cdd8"],
+["Téléphones","Smartphones et accessoires","photo-1511707171634-5f897ff02aa9"],
+["Beauté","Cosmétiques et soins","photo-1596462502278-27bfdc403348"],
+["Restauration","Restaurants et plats","photo-1517248135467-4c7edcad34c4"],
+["Maison","Meubles et équipement","photo-1586023492125-27b2c045efd7"],
+["Construction","Matériaux et BTP","photo-1541888946425-d81bb19240f5"],
+["Immobilier","Location et vente","photo-1560518883-ce09059eeffa"],
+["Santé","Pharmacies et soins","photo-1631549916768-4119b2e5f926"],
+["Agriculture","Produits du terroir","photo-1500937386664-56d1dfef3854"],
+["Services","Réparations et artisans","photo-1530124566582-a618bc2615dc"],
+["Petites structures","Commerces de quartier","photo-1472851294608-062f824d29cc"]];
 var html="",options="";
-cats.forEach(function(c){html+='<div class="carte"><div class="icone">'+c[0]+'</div><h3>'+c[1]+'</h3><p>'+c[2]+'</p></div>';options+="<option>"+c[1]+"</option>";});
+cats.forEach(function(c){
+html+='<div class="carte"><img src="https://images.unsplash.com/'+c[2]+'?w=600" alt="'+c[0]+'"><h3>'+c[0]+'</h3><p>'+c[1]+'</p></div>';
+options+="<option>"+c[0]+"</option>";});
 document.getElementById("categories").innerHTML=html;
 document.getElementById("dom").innerHTML="<option>Choisis ton domaine</option>"+options+"<option>Autre</option>";
 var ved="";
