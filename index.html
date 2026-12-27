@@ -162,7 +162,7 @@ var plats=[
 ["Plats en sauce","Feuilles de manioc, atanga, gombo","photo-1547592180-85f173990554"]];
 var ph="";
 plats.forEach(function(p){
-ph+='<div class="carte"><img src="https://images.unsplash.com/'+p[2]+'?w=600" alt="'+p[0]+'"><h3>'+p[0]+'</h3><p>'+p[1]+'</p><a href="#conseiller">Commander</a></div>';});
+ph+='<div class="carte"><img src="https://images.unsplash.com/'+p[2]+'?w=600" alt="'+p[0]+'"><h3>'+p[0]+'</h3><p>'+p[1]+'</p><a href="https://wa.me/24174605076?text=Bonjour%20Market241,%20je%20veux%20commander%20'+p[0]+'">Commander</a></div>';});
 document.getElementById("plats").innerHTML=ph;
 var resto="";
 for(var j=0;j<4;j++){resto+='<div class="vedette"><div class="icone">🍽️</div><h3>Restaurant libre</h3><p>Ton restaurant ici</p><a href="#conseiller">Réserver</a></div>';}
