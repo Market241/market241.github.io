@@ -26,10 +26,14 @@ h2{font-size:26px;margin-bottom:6px}.sous{color:#555;margin-bottom:18px}
 .vedette a{color:#0a7a3d;font-weight:bold;text-decoration:none;display:inline-block;margin-top:10px}
 .bloc{background:#fff;border-radius:16px;padding:22px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
 .bloc p{line-height:1.6;margin-bottom:12px}
+.conseiller{background:#0a7a3d;border-radius:16px;padding:22px;color:#fff}
+.conseiller p{line-height:1.6;margin-bottom:12px}
 input,select,textarea{width:100%;padding:13px;margin:7px 0;border:1px solid #ccc;border-radius:10px;font-size:16px}
 button{width:100%;background:#0a7a3d;color:#fff;border:none;padding:15px;border-radius:30px;font-size:17px;font-weight:bold;margin-top:10px}
+.conseiller button{background:#f7c948;color:#1a2b1a}
 .contacts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
 .contacts a{text-align:center;background:#e8f5ec;color:#0a7a3d;padding:13px;border-radius:12px;text-decoration:none;font-weight:bold}
+.flottant{position:fixed;right:16px;bottom:16px;background:#0a7a3d;color:#fff;padding:14px 18px;border-radius:30px;text-decoration:none;font-weight:bold;box-shadow:0 4px 12px rgba(0,0,0,.3);z-index:10}
 footer{background:#0a7a3d;color:#fff;text-align:center;padding:22px 14px}
 </style>
 </head>
@@ -44,7 +48,7 @@ footer{background:#0a7a3d;color:#fff;text-align:center;padding:22px 14px}
 <b>📢 ESPACE PUBLICITAIRE</b>
 <h2>Votre boutique ici</h2>
 <p>Devant tous les clients de Libreville, dès l'ouverture du site.</p>
-<a href="https://wa.me/24174605076?text=Bonjour%20Market241%2C%20je%20veux%20r%C3%A9server%20l%27espace%20publicitaire">Réserver cet espace</a>
+<a href="#conseiller">Réserver cet espace</a>
 </div></div>
 <section id="client">
 <h2>Espace Client</h2>
@@ -60,6 +64,31 @@ footer{background:#0a7a3d;color:#fff;text-align:center;padding:22px 14px}
 <h2>Produits et Services</h2>
 <p class="sous">Les produits et services de nos commerçants arrivent ici, catégorie par catégorie.</p>
 <div class="bloc"><p>Tu es commerçant à Libreville ? Tes produits et tes services peuvent apparaître ici, devant tous les clients de Market241.</p></div>
+</section>
+<section id="conseiller">
+<h2>💬 Parler à un conseiller</h2>
+<p class="sous">Une question sur la publicité ou sur ta boutique ? Notre conseiller te répond personnellement.</p>
+<div class="conseiller">
+<p>Dis-nous qui tu es, et notre conseiller te proposera la formule adaptée à ton commerce.</p>
+<input id="c-nom" placeholder="Nom de ta boutique">
+<input id="c-commerce" placeholder="C'est quoi ton commerce ?">
+<input id="c-quartier" placeholder="Ton quartier à Libreville">
+<select id="c-choix">
+<option>Qu'est-ce qui t'intéresse ?</option>
+<option>La grande bannière publicitaire</option>
+<option>Un emplacement en vedette</option>
+<option>Juste ma boutique sur Market241</option>
+<option>Je ne sais pas encore, conseillez-moi</option>
+</select>
+<select id="c-duree">
+<option>Pour combien de temps ?</option>
+<option>Une semaine</option>
+<option>Un mois</option>
+<option>Plusieurs mois</option>
+<option>Je ne sais pas encore</option>
+</select>
+<button onclick="conseiller()">Parler au conseiller</button>
+</div>
 </section>
 <section id="commercant">
 <h2>Espace Commerçant</h2>
@@ -83,6 +112,7 @@ footer{background:#0a7a3d;color:#fff;text-align:center;padding:22px 14px}
 </div>
 </section>
 <footer><p><b>Market241</b></p><p>Le regroupement des commerçants du Gabon.</p><p>074 60 50 76 / 065 60 50 76</p></footer>
+<a class="flottant" href="#conseiller">💬 Conseiller</a>
 <script>
 var cats=[["👕","Vêtements","Mode homme, femme, enfant"],["👟","Chaussures","Toutes les pointures"],["🛒","Supermarché","Alimentation et courses"],["🚗","Automobile","Véhicules, pièces, garages"],["📱","Téléphones","Smartphones et accessoires"],["💄","Beauté","Cosmétiques et soins"],["🍽️","Restauration","Restaurants et plats"],["🏠","Maison","Meubles et équipement"],["🏗️","Construction","Matériaux et BTP"],["🏡","Immobilier","Location et vente"],["💊","Santé","Pharmacies et soins"],["🌾","Agriculture","Produits du terroir"],["🔧","Services","Réparations et artisans"],["🏪","Petites structures","Commerces de quartier"]];
 var html="",options="";
@@ -90,8 +120,17 @@ cats.forEach(function(c){html+='<div class="carte"><div class="icone">'+c[0]+'</
 document.getElementById("categories").innerHTML=html;
 document.getElementById("dom").innerHTML="<option>Choisis ton domaine</option>"+options+"<option>Autre</option>";
 var ved="";
-for(var i=0;i<4;i++){ved+='<div class="vedette"><div class="icone">⭐</div><h3>Emplacement libre</h3><p>Ta boutique ici</p><a href="https://wa.me/24174605076?text=Bonjour%20Market241%2C%20je%20veux%20un%20emplacement%20en%20vedette">Réserver</a></div>';}
+for(var i=0;i<4;i++){ved+='<div class="vedette"><div class="icone">⭐</div><h3>Emplacement libre</h3><p>Ta boutique ici</p><a href="#conseiller">Réserver</a></div>';}
 document.getElementById("vedettes").innerHTML=ved;
+function conseiller(){
+var t="Bonjour, je veux parler à un conseiller Market241.%0A"
++"Boutique : "+document.getElementById("c-nom").value+"%0A"
++"Commerce : "+document.getElementById("c-commerce").value+"%0A"
++"Quartier : "+document.getElementById("c-quartier").value+"%0A"
++"Je veux : "+document.getElementById("c-choix").value+"%0A"
++"Durée : "+document.getElementById("c-duree").value;
+window.open("https://wa.me/24174605076?text="+t);
+}
 function envoyer(){
 var t="Bonjour Market241, je suis commerçant et je veux rejoindre la plateforme.%0A"
 +"Boutique : "+document.getElementById("nom").value+"%0A"
