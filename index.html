@@ -24,7 +24,8 @@ h2{font-size:26px;margin-bottom:6px}.sous{color:#555;margin-bottom:18px}
 .carte{background:#fff;border-radius:16px;overflow:hidden;text-align:center;box-shadow:0 3px 10px rgba(0,0,0,.12)}
 .carte img{width:100%;height:110px;object-fit:cover;display:block;background:#3a75c4}
 .carte h3{margin-top:10px;font-size:17px}
-.carte p{color:#666;font-size:13px;margin:4px 6px 14px}
+.carte p{color:#666;font-size:13px;margin:4px 6px 10px}
+.carte a{background:#009e60;color:#fff;padding:9px 18px;border-radius:20px;text-decoration:none;font-weight:bold;display:inline-block;margin-bottom:14px}
 .vedette{background:#fff;border:3px dashed #ffb703;border-radius:16px;padding:20px 14px;text-align:center}
 .vedette .icone{font-size:38px}.vedette h3{margin-top:8px;font-size:17px}
 .vedette p{color:#666;font-size:13px;margin-top:4px}
@@ -67,6 +68,13 @@ footer b{color:#fcd116;font-size:20px}
 <p class="sous">Les boutiques mises en avant sur Market241.</p>
 <div class="grille" id="vedettes"></div>
 </section>
+<section id="restauration">
+<h2>🍽️ Restauration gabonaise</h2>
+<p class="sous">Les restaurants de Libreville, leurs plats, et la commande directe.</p>
+<div class="grille" id="plats"></div>
+<p class="sous" style="margin-top:20px">Tu as un restaurant, un maquis ou une gargote ? Ton emplacement est ici.</p>
+<div class="grille" id="restaurants"></div>
+</section>
 <section>
 <h2>Produits et Services</h2>
 <p class="sous">Les produits et services de nos commerçants arrivent ici, catégorie par catégorie.</p>
@@ -77,13 +85,14 @@ footer b{color:#fcd116;font-size:20px}
 <p class="sous">Une question sur la publicité ou sur ta boutique ? Notre conseiller te répond personnellement.</p>
 <div class="conseiller">
 <p>Dis-nous qui tu es, et notre conseiller te proposera la formule adaptée à ton commerce.</p>
-<input id="c-nom" placeholder="Nom de ta boutique">
+<input id="c-nom" placeholder="Nom de ta boutique ou de ton restaurant">
 <input id="c-commerce" placeholder="C'est quoi ton commerce ?">
 <input id="c-quartier" placeholder="Ton quartier à Libreville">
 <select id="c-choix">
 <option>Qu'est-ce qui t'intéresse ?</option>
 <option>La grande bannière publicitaire</option>
 <option>Un emplacement en vedette</option>
+<option>Un emplacement restaurant</option>
 <option>Juste ma boutique sur Market241</option>
 <option>Je ne sais pas encore, conseillez-moi</option>
 </select>
@@ -103,7 +112,7 @@ footer b{color:#fcd116;font-size:20px}
 <div class="bloc">
 <p><b>Comment ça marche ?</b></p>
 <p>1. Tu remplis le formulaire ci-dessous.<br>2. Notre équipe te contacte.<br>3. Nous souscrivons ensemble ton contrat Market241.<br>4. Ta boutique ouvre en ligne, devant tous les clients.</p>
-<input id="nom" placeholder="Nom de ta boutique">
+<input id="nom" placeholder="Nom de ta boutique ou de ton restaurant">
 <input id="resp" placeholder="Ton nom">
 <input id="tel" placeholder="Ton numéro de téléphone">
 <select id="dom"><option>Choisis ton domaine</option></select>
@@ -129,7 +138,7 @@ var cats=[
 ["Automobile","Véhicules, pièces, garages","photo-1494976388531-d1058494cdd8"],
 ["Téléphones","Smartphones et accessoires","photo-1511707171634-5f897ff02aa9"],
 ["Beauté","Cosmétiques et soins","photo-1596462502278-27bfdc403348"],
-["Restauration","Restaurants et plats","photo-1517248135467-4c7edcad34c4"],
+["Restauration","Restaurants et plats gabonais","photo-1517248135467-4c7edcad34c4"],
 ["Maison","Meubles et équipement","photo-1586023492125-27b2c045efd7"],
 ["Construction","Matériaux et BTP","photo-1541888946425-d81bb19240f5"],
 ["Immobilier","Location et vente","photo-1560518883-ce09059eeffa"],
@@ -146,6 +155,18 @@ document.getElementById("dom").innerHTML="<option>Choisis ton domaine</option>"+
 var ved="";
 for(var i=0;i<4;i++){ved+='<div class="vedette"><div class="icone">⭐</div><h3>Emplacement libre</h3><p>Ta boutique ici</p><a href="#conseiller">Réserver</a></div>';}
 document.getElementById("vedettes").innerHTML=ved;
+var plats=[
+["Poisson braisé","Avec banane plantain ou manioc","photo-1519708227418-c8fd9a32b7a2"],
+["Poulet nyembwé","Le plat national, sauce graine","photo-1532550907401-a500c9a57435"],
+["Brochettes grillées","Viande, poulet, poisson","photo-1555939594-58d7cb561ad1"],
+["Plats en sauce","Feuilles de manioc, atanga, gombo","photo-1547592180-85f173990554"]];
+var ph="";
+plats.forEach(function(p){
+ph+='<div class="carte"><img src="https://images.unsplash.com/'+p[2]+'?w=600" alt="'+p[0]+'"><h3>'+p[0]+'</h3><p>'+p[1]+'</p><a href="#conseiller">Commander</a></div>';});
+document.getElementById("plats").innerHTML=ph;
+var resto="";
+for(var j=0;j<4;j++){resto+='<div class="vedette"><div class="icone">🍽️</div><h3>Restaurant libre</h3><p>Ton restaurant ici</p><a href="#conseiller">Réserver</a></div>';}
+document.getElementById("restaurants").innerHTML=resto;
 function conseiller(){
 var t="Bonjour, je veux parler à un conseiller Market241.%0A"
 +"Boutique : "+document.getElementById("c-nom").value+"%0A"
