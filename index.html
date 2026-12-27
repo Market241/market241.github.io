@@ -191,9 +191,9 @@ window.open("https://wa.me/24174605076?text="+t);
 👁️ Visites : <span id="compteur">...</span>
 </div>
 <script>
-fetch("https://api.counterapi.dev/v1/market241/visites/up")
+fetch("https://abacus.jasoncameron.dev/hit/market241/visites")
 .then(r=>r.json())
-.then(d=>{document.getElementById("compteur").textContent=d.count;})
+.then(d=>{document.getElementById("compteur").textContent=d.value;})
 .catch(()=>{document.getElementById("compteur").textContent="—";});
 </script>
 </body>
