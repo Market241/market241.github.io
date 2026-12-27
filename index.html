@@ -7,34 +7,101 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
 body{background:#f4f6f4;color:#1a2b1a}
-header{background:#0a7a3d;color:white;padding:28px 18px;text-align:center}
-header h1{font-size:42px}
-header p{margin-top:6px;font-size:17px}
+header{background:#0a7a3d;color:#fff;padding:28px 18px;text-align:center}
+header h1{font-size:42px}header p{margin-top:6px;font-size:17px}
 .boutons{margin-top:20px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.boutons a{background:white;color:#0a7a3d;padding:14px 20px;border-radius:30px;text-decoration:none;font-weight:bold}
-.boutons a.commercant{background:#f7c948;color:#1a2b1a}
+.boutons a{background:#fff;color:#0a7a3d;padding:14px 20px;border-radius:30px;text-decoration:none;font-weight:bold}
+.boutons a.c{background:#f7c948;color:#1a2b1a}
 .pub{max-width:900px;margin:16px auto 0;padding:0 16px}
-.pub-boite{background:linear-gradient(135deg,#f7c948,#f39c12);border-radius:16px;padding:24px 18px;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.12)}
-.pub-boite .petit{font-size:13px;font-weight:bold;letter-spacing:2px}
-.pub-boite h2{font-size:24px;margin:8px 0}
-.pub-boite p{margin-bottom:16px}
-.pub-boite a{background:#0a7a3d;color:white;padding:13px 22px;border-radius:30px;text-decoration:none;font-weight:bold;display:inline-block}
+.pub div{background:linear-gradient(135deg,#f7c948,#f39c12);border-radius:16px;padding:24px 18px;text-align:center}
+.pub h2{font-size:24px;margin:8px 0}.pub p{margin-bottom:16px}
+.pub a{background:#0a7a3d;color:#fff;padding:13px 22px;border-radius:30px;text-decoration:none;font-weight:bold;display:inline-block}
 section{padding:26px 16px;max-width:900px;margin:auto}
-h2{font-size:26px;margin-bottom:6px}
-.sous{color:#555;margin-bottom:18px}
+h2{font-size:26px;margin-bottom:6px}.sous{color:#555;margin-bottom:18px}
 .grille{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.carte{background:white;border-radius:16px;padding:20px 14px;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.08)}
-.carte .icone{font-size:38px}
-.carte h3{margin-top:8px;font-size:17px}
-.carte p{color:#666;font-size:13px;margin-top:4px}
-.vedette{background:white;border:2px dashed #f39c12;border-radius:16px;padding:20px 14px;text-align:center}
-.vedette .icone{font-size:38px}
-.vedette h3{margin-top:8px;font-size:17px}
-.vedette p{color:#666;font-size:13px;margin-top:4px}
+.carte,.vedette{background:#fff;border-radius:16px;padding:20px 14px;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.vedette{border:2px dashed #f39c12;box-shadow:none}
+.icone{font-size:38px}.carte h3,.vedette h3{margin-top:8px;font-size:17px}
+.carte p,.vedette p{color:#666;font-size:13px;margin-top:4px}
 .vedette a{color:#0a7a3d;font-weight:bold;text-decoration:none;display:inline-block;margin-top:10px}
-.bloc{background:white;border-radius:16px;padding:22px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.bloc{background:#fff;border-radius:16px;padding:22px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
 .bloc p{line-height:1.6;margin-bottom:12px}
 input,select,textarea{width:100%;padding:13px;margin:7px 0;border:1px solid #ccc;border-radius:10px;font-size:16px}
-button{width:100%;background:#0a7a3d;color:white;border:none;padding:15px;border-radius:30px;font-size:17px;font-weight:bold;margin-top:10px}
+button{width:100%;background:#0a7a3d;color:#fff;border:none;padding:15px;border-radius:30px;font-size:17px;font-weight:bold;margin-top:10px}
 .contacts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
-.contacts a{text-align:center
+.contacts a{text-align:center;background:#e8f5ec;color:#0a7a3d;padding:13px;border-radius:12px;text-decoration:none;font-weight:bold}
+footer{background:#0a7a3d;color:#fff;text-align:center;padding:22px 14px}
+</style>
+</head>
+<body>
+<header>
+<h1>Market241</h1>
+<p>Le marché du Gabon, dans ta poche.</p>
+<p>Toutes les boutiques de Libreville, au même endroit.</p>
+<div class="boutons"><a href="#client">Je suis client</a><a class="c" href="#commercant">Je suis commerçant</a></div>
+</header>
+<div class="pub"><div>
+<b>📢 ESPACE PUBLICITAIRE</b>
+<h2>Votre boutique ici</h2>
+<p>Devant tous les clients de Libreville, dès l'ouverture du site.</p>
+<a href="https://wa.me/24174605076?text=Bonjour%20Market241%2C%20je%20veux%20r%C3%A9server%20l%27espace%20publicitaire">Réserver cet espace</a>
+</div></div>
+<section id="client">
+<h2>Espace Client</h2>
+<p class="sous">Choisis une catégorie et découvre les boutiques en ligne.</p>
+<div class="grille" id="categories"></div>
+</section>
+<section>
+<h2>⭐ Boutiques en vedette</h2>
+<p class="sous">Les boutiques mises en avant sur Market241.</p>
+<div class="grille" id="vedettes"></div>
+</section>
+<section>
+<h2>Produits et Services</h2>
+<p class="sous">Les produits et services de nos commerçants arrivent ici, catégorie par catégorie.</p>
+<div class="bloc"><p>Tu es commerçant à Libreville ? Tes produits et tes services peuvent apparaître ici, devant tous les clients de Market241.</p></div>
+</section>
+<section id="commercant">
+<h2>Espace Commerçant</h2>
+<p class="sous">Réservé aux commerçants qui veulent rejoindre Market241.</p>
+<div class="bloc">
+<p><b>Comment ça marche ?</b></p>
+<p>1. Tu remplis le formulaire ci-dessous.<br>2. Notre équipe te contacte.<br>3. Nous souscrivons ensemble ton contrat Market241.<br>4. Ta boutique ouvre en ligne, devant tous les clients.</p>
+<input id="nom" placeholder="Nom de ta boutique">
+<input id="resp" placeholder="Ton nom">
+<input id="tel" placeholder="Ton numéro de téléphone">
+<select id="dom"><option>Choisis ton domaine</option></select>
+<input id="quartier" placeholder="Ton quartier à Libreville">
+<textarea id="msg" placeholder="Dis-nous ce que tu vends"></textarea>
+<button onclick="envoyer()">Envoyer ma demande</button>
+<div class="contacts">
+<a href="https://wa.me/24174605076">WhatsApp 074 60 50 76</a>
+<a href="https://wa.me/24165605076">WhatsApp 065 60 50 76</a>
+<a href="tel:+24174605076">Appeler</a>
+<a href="mailto:lmounanga@gmail.com">Mail</a>
+</div>
+</div>
+</section>
+<footer><p><b>Market241</b></p><p>Le regroupement des commerçants du Gabon.</p><p>074 60 50 76 / 065 60 50 76</p></footer>
+<script>
+var cats=[["👕","Vêtements","Mode homme, femme, enfant"],["👟","Chaussures","Toutes les pointures"],["🛒","Supermarché","Alimentation et courses"],["🚗","Automobile","Véhicules, pièces, garages"],["📱","Téléphones","Smartphones et accessoires"],["💄","Beauté","Cosmétiques et soins"],["🍽️","Restauration","Restaurants et plats"],["🏠","Maison","Meubles et équipement"],["🏗️","Construction","Matériaux et BTP"],["🏡","Immobilier","Location et vente"],["💊","Santé","Pharmacies et soins"],["🌾","Agriculture","Produits du terroir"],["🔧","Services","Réparations et artisans"],["🏪","Petites structures","Commerces de quartier"]];
+var html="",options="";
+cats.forEach(function(c){html+='<div class="carte"><div class="icone">'+c[0]+'</div><h3>'+c[1]+'</h3><p>'+c[2]+'</p></div>';options+="<option>"+c[1]+"</option>";});
+document.getElementById("categories").innerHTML=html;
+document.getElementById("dom").innerHTML="<option>Choisis ton domaine</option>"+options+"<option>Autre</option>";
+var ved="";
+for(var i=0;i<4;i++){ved+='<div class="vedette"><div class="icone">⭐</div><h3>Emplacement libre</h3><p>Ta boutique ici</p><a href="https://wa.me/24174605076?text=Bonjour%20Market241%2C%20je%20veux%20un%20emplacement%20en%20vedette">Réserver</a></div>';}
+document.getElementById("vedettes").innerHTML=ved;
+function envoyer(){
+var t="Bonjour Market241, je suis commerçant et je veux rejoindre la plateforme.%0A"
++"Boutique : "+document.getElementById("nom").value+"%0A"
++"Responsable : "+document.getElementById("resp").value+"%0A"
++"Téléphone : "+document.getElementById("tel").value+"%0A"
++"Domaine : "+document.getElementById("dom").value+"%0A"
++"Quartier : "+document.getElementById("quartier").value+"%0A"
++"Message : "+document.getElementById("msg").value;
+window.open("https://wa.me/24174605076?text="+t);
+}
+</script>
+</body>
+</html>
