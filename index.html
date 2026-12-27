@@ -3,20 +3,123 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Market241</title>
+<title>Market241 - Le marché du Gabon, dans ta poche</title>
 <style>
-body{font-family:Arial,sans-serif;background:#0a7a42;color:white;text-align:center;padding:40px 20px;margin:0}
-h1{font-size:48px;margin:10px 0}
-p{font-size:20px}
-.carte{background:white;color:#222;border-radius:16px;padding:20px;margin:20px auto;max-width:400px}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f4f6f4;color:#1a2b1a}
+header{background:#0a7a3d;color:white;padding:28px 18px;text-align:center}
+header h1{font-size:42px}
+header p{margin-top:6px;font-size:17px}
+.boutons{margin-top:20px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.boutons a{background:white;color:#0a7a3d;padding:14px 20px;border-radius:30px;text-decoration:none;font-weight:bold}
+.boutons a.commercant{background:#f7c948;color:#1a2b1a}
+section{padding:26px 16px;max-width:900px;margin:auto}
+h2{font-size:26px;margin-bottom:6px}
+.sous{color:#555;margin-bottom:18px}
+.grille{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.carte{background:white;border-radius:16px;padding:20px 14px;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.carte .icone{font-size:38px}
+.carte h3{margin-top:8px;font-size:17px}
+.carte p{color:#666;font-size:13px;margin-top:4px}
+.bloc{background:white;border-radius:16px;padding:22px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.bloc p{line-height:1.6;margin-bottom:12px}
+input,select,textarea{width:100%;padding:13px;margin:7px 0;border:1px solid #ccc;border-radius:10px;font-size:16px}
+button{width:100%;background:#0a7a3d;color:white;border:none;padding:15px;border-radius:30px;font-size:17px;font-weight:bold;margin-top:10px}
+.contacts{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.contacts a{flex:1;text-align:center;background:#e8f5ec;color:#0a7a3d;padding:13px;border-radius:12px;text-decoration:none;font-weight:bold}
+footer{background:#0a7a3d;color:white;text-align:center;padding:22px 14px}
 </style>
 </head>
 <body>
+<header>
 <h1>Market241</h1>
 <p>Le marché du Gabon, dans ta poche.</p>
-<div class="carte">
-<h2>Bienvenue !</h2>
-<p>Notre application arrive très bientôt.</p>
+<p>Toutes les boutiques de Libreville, au même endroit.</p>
+<div class="boutons">
+<a href="#client">Je suis client</a>
+<a class="commercant" href="#commercant">Je suis commerçant</a>
 </div>
+</header>
+
+<section id="client">
+<h2>Espace Client</h2>
+<p class="sous">Choisis une catégorie et découvre les boutiques en ligne.</p>
+<div class="grille">
+<div class="carte"><div class="icone">👕</div><h3>Vêtements</h3><p>Mode homme, femme, enfant</p></div>
+<div class="carte"><div class="icone">👟</div><h3>Chaussures</h3><p>Toutes les pointures</p></div>
+<div class="carte"><div class="icone">🛒</div><h3>Supermarché</h3><p>Alimentation et courses</p></div>
+<div class="carte"><div class="icone">🚗</div><h3>Automobile</h3><p>Véhicules, pièces, garages</p></div>
+<div class="carte"><div class="icone">📱</div><h3>Téléphones</h3><p>Smartphones et accessoires</p></div>
+<div class="carte"><div class="icone">💄</div><h3>Beauté</h3><p>Cosmétiques et soins</p></div>
+<div class="carte"><div class="icone">🍽️</div><h3>Restauration</h3><p>Restaurants et plats</p></div>
+<div class="carte"><div class="icone">🏠</div><h3>Maison</h3><p>Meubles et équipement</p></div>
+<div class="carte"><div class="icone">🏗️</div><h3>Construction</h3><p>Matériaux et BTP</p></div>
+<div class="carte"><div class="icone">🏡</div><h3>Immobilier</h3><p>Location et vente</p></div>
+<div class="carte"><div class="icone">💊</div><h3>Santé</h3><p>Pharmacies et soins</p></div>
+<div class="carte"><div class="icone">🌾</div><h3>Agriculture</h3><p>Produits du terroir</p></div>
+<div class="carte"><div class="icone">🔧</div><h3>Services</h3><p>Réparations et artisans</p></div>
+<div class="carte"><div class="icone">🏪</div><h3>Petites structures</h3><p>Commerces de quartier</p></div>
+</div>
+</section>
+
+<section>
+<h2>Produits et Services</h2>
+<p class="sous">Les produits et services de nos commerçants arrivent ici, catégorie par catégorie.</p>
+<div class="bloc"><p>Tu es commerçant à Libreville ? Tes produits et tes services peuvent apparaître ici, devant tous les clients de Market241.</p></div>
+</section>
+
+<section id="commercant">
+<h2>Espace Commerçant</h2>
+<p class="sous">Réservé aux commerçants qui veulent rejoindre Market241.</p>
+<div class="bloc">
+<p><b>Comment ça marche ?</b></p>
+<p>1. Tu remplis le formulaire ci-dessous.<br>
+2. Notre équipe te contacte.<br>
+3. Nous souscrivons ensemble ton contrat Market241.<br>
+4. Ta boutique ouvre en ligne, devant tous les clients.</p>
+
+<input id="nom" placeholder="Nom de ta boutique">
+<input id="responsable" placeholder="Ton nom">
+<input id="tel" placeholder="Ton numéro de téléphone">
+<select id="domaine">
+<option>Choisis ton domaine</option>
+<option>Vêtements</option><option>Chaussures</option>
+<option>Supermarché</option><option>Automobile</option>
+<option>Téléphones</option><option>Beauté</option>
+<option>Restauration</option><option>Maison</option>
+<option>Construction</option><option>Immobilier</option>
+<option>Santé</option><option>Agriculture</option>
+<option>Services</option><option>Petite structure</option>
+<option>Autre</option>
+</select>
+<input id="quartier" placeholder="Ton quartier à Libreville">
+<textarea id="message" placeholder="Dis-nous ce que tu vends"></textarea>
+<button onclick="envoyer()">Envoyer ma demande</button>
+
+<div class="contacts">
+<a href="https://wa.me/24100000000">WhatsApp</a>
+<a href="tel:+24100000000">Téléphone</a>
+<a href="mailto:contact@market241.ga">Mail</a>
+</div>
+</div>
+</section>
+
+<footer>
+<p><b>Market241</b></p>
+<p>Le regroupement des commerçants du Gabon.</p>
+</footer>
+
+<script>
+function envoyer(){
+var texte="Bonjour Market241, je suis commerçant et je veux rejoindre la plateforme.%0A"
++"Boutique : "+document.getElementById('nom').value+"%0A"
++"Responsable : "+document.getElementById('responsable').value+"%0A"
++"Téléphone : "+document.getElementById('tel').value+"%0A"
++"Domaine : "+document.getElementById('domaine').value+"%0A"
++"Quartier : "+document.getElementById('quartier').value+"%0A"
++"Message : "+document.getElementById('message').value;
+window.open("https://wa.me/24100000000?text="+texte);
+}
+</script>
 </body>
 </html>
