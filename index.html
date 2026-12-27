@@ -25,8 +25,8 @@ h2{font-size:26px;margin-bottom:6px}
 .bloc p{line-height:1.6;margin-bottom:12px}
 input,select,textarea{width:100%;padding:13px;margin:7px 0;border:1px solid #ccc;border-radius:10px;font-size:16px}
 button{width:100%;background:#0a7a3d;color:white;border:none;padding:15px;border-radius:30px;font-size:17px;font-weight:bold;margin-top:10px}
-.contacts{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
-.contacts a{flex:1;text-align:center;background:#e8f5ec;color:#0a7a3d;padding:13px;border-radius:12px;text-decoration:none;font-weight:bold}
+.contacts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.contacts a{text-align:center;background:#e8f5ec;color:#0a7a3d;padding:13px;border-radius:12px;text-decoration:none;font-weight:bold}
 footer{background:#0a7a3d;color:white;text-align:center;padding:22px 14px}
 </style>
 </head>
@@ -97,9 +97,10 @@ footer{background:#0a7a3d;color:white;text-align:center;padding:22px 14px}
 <button onclick="envoyer()">Envoyer ma demande</button>
 
 <div class="contacts">
-<a href="https://wa.me/24100000000">WhatsApp</a>
-<a href="tel:+24100000000">Téléphone</a>
-<a href="mailto:contact@market241.ga">Mail</a>
+<a href="https://wa.me/24174605076">WhatsApp 074 60 50 76</a>
+<a href="https://wa.me/24165605076">WhatsApp 065 60 50 76</a>
+<a href="tel:+24174605076">Appeler</a>
+<a href="mailto:lmounanga@gmail.com">Mail</a>
 </div>
 </div>
 </section>
@@ -107,6 +108,7 @@ footer{background:#0a7a3d;color:white;text-align:center;padding:22px 14px}
 <footer>
 <p><b>Market241</b></p>
 <p>Le regroupement des commerçants du Gabon.</p>
+<p>074 60 50 76 / 065 60 50 76</p>
 </footer>
 
 <script>
@@ -118,7 +120,7 @@ var texte="Bonjour Market241, je suis commerçant et je veux rejoindre la platef
 +"Domaine : "+document.getElementById('domaine').value+"%0A"
 +"Quartier : "+document.getElementById('quartier').value+"%0A"
 +"Message : "+document.getElementById('message').value;
-window.open("https://wa.me/24100000000?text="+texte);
+window.open("https://wa.me/24174605076?text="+texte);
 }
 </script>
 </body>
