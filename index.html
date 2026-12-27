@@ -187,5 +187,14 @@ var t="Bonjour Market241, je suis commerçant et je veux rejoindre la plateforme
 window.open("https://wa.me/24174605076?text="+t);
 }
 </script>
+  <div style="text-align:center;padding:15px;font-size:14px;color:#555">
+👁️ Visites : <span id="compteur">...</span>
+</div>
+<script>
+fetch("https://api.counterapi.dev/v1/market241/visites/up")
+.then(r=>r.json())
+.then(d=>{document.getElementById("compteur").textContent=d.count;})
+.catch(()=>{document.getElementById("compteur").textContent="—";});
+</script>
 </body>
 </html>
